@@ -1,0 +1,144 @@
+{
+  "tipo": "arvore_monotonica_calibrada",
+  "nodes": [
+    {
+      "id": 0,
+      "limite_ratio": 0.26340949535369873,
+      "esquerda": 1,
+      "direita": 8,
+      "p_bruta": 0.15719827316523804,
+      "n": 95898
+    },
+    {
+      "id": 1,
+      "limite_ratio": 0.18649324029684067,
+      "esquerda": 2,
+      "direita": 5,
+      "p_bruta": 0.13293143521208595,
+      "n": 68840
+    },
+    {
+      "id": 2,
+      "limite_ratio": 0.09747344255447388,
+      "esquerda": 3,
+      "direita": 4,
+      "p_bruta": 0.12408097699610765,
+      "n": 48557
+    },
+    {
+      "id": 3,
+      "limite_ratio": null,
+      "esquerda": -1,
+      "direita": -1,
+      "p_bruta": 0.116200125339461,
+      "n": 19148
+    },
+    {
+      "id": 4,
+      "limite_ratio": null,
+      "esquerda": -1,
+      "direita": -1,
+      "p_bruta": 0.12921214594171848,
+      "n": 29409
+    },
+    {
+      "id": 5,
+      "limite_ratio": 0.24747449159622192,
+      "esquerda": 6,
+      "direita": 7,
+      "p_bruta": 0.15411921313415178,
+      "n": 20283
+    },
+    {
+      "id": 6,
+      "limite_ratio": null,
+      "esquerda": -1,
+      "direita": -1,
+      "p_bruta": 0.15219753682685344,
+      "n": 16564
+    },
+    {
+      "id": 7,
+      "limite_ratio": null,
+      "esquerda": -1,
+      "direita": -1,
+      "p_bruta": 0.16267813928475394,
+      "n": 3719
+    },
+    {
+      "id": 8,
+      "limite_ratio": 0.3676944971084595,
+      "esquerda": 9,
+      "direita": 12,
+      "p_bruta": 0.21893709808559392,
+      "n": 27058
+    },
+    {
+      "id": 9,
+      "limite_ratio": 0.31930865347385406,
+      "esquerda": 10,
+      "direita": 11,
+      "p_bruta": 0.196506296790668,
+      "n": 17231
+    },
+    {
+      "id": 10,
+      "limite_ratio": null,
+      "esquerda": -1,
+      "direita": -1,
+      "p_bruta": 0.1863529871144084,
+      "n": 10244
+    },
+    {
+      "id": 11,
+      "limite_ratio": null,
+      "esquerda": -1,
+      "direita": -1,
+      "p_bruta": 0.21139258623157298,
+      "n": 6987
+    },
+    {
+      "id": 12,
+      "limite_ratio": 0.44229353964328766,
+      "esquerda": 13,
+      "direita": 14,
+      "p_bruta": 0.2582680370408059,
+      "n": 9827
+    },
+    {
+      "id": 13,
+      "limite_ratio": null,
+      "esquerda": -1,
+      "direita": -1,
+      "p_bruta": 0.24469413233458182,
+      "n": 6408
+    },
+    {
+      "id": 14,
+      "limite_ratio": null,
+      "esquerda": -1,
+      "direita": -1,
+      "p_bruta": 0.28370868675051186,
+      "n": 3419
+    }
+  ],
+  "calibracao": {
+    "metodo": "Sigmoide no logit da probabilidade bruta, inclinação não negativa",
+    "a": 1.1185684273163505,
+    "b": 0.35066052689516486,
+    "ano": 2014
+  },
+  "limites_ratio": {
+    "min": 0.01889313210848644,
+    "max": 0.5208333333333334,
+    "criterio": "Quantis 0,5% e 99,5% do treinamento"
+  },
+  "limiar_revisao": 0.28698072869313196,
+  "alvo": {
+    "nome": "default",
+    "evento": "Charged Off na curadoria; 0 = Fully Paid e 1 = default",
+    "nao_e": "Aprovação bancária, prazo fixo de 90 dias ou probabilidade validada no Brasil"
+  },
+  "fonte_sha256": "207d65b2712f775a91404496ab27c786ac0da6b0f977f849e6d5d8149e925acc",
+  "regra_participacao": "Somente apoio didático no crédito pessoal não consignado; demais modalidades sem inferência."
+}

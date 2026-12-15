@@ -1,0 +1,326 @@
+{
+  "ambiente": {
+    "python": "3.15.3",
+    "sklearn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  },
+  "fonte": {
+    "doi": "10.5281/zenodo.11295916",
+    "licenca": "CC BY 4.0",
+    "sha256": "207d65b2712f775a91404496ab27c786ac0da6b0f977f849e6d5d8149e925acc",
+    "linhas_originais": 1347681,
+    "linhas_invalidas_excluidas": 0,
+    "ids_duplicados": 0
+  },
+  "alvo": {
+    "nome": "default",
+    "evento": "Charged Off na curadoria; 0 = Fully Paid e 1 = default",
+    "nao_e": "Aprovação bancária, prazo fixo de 90 dias ou probabilidade validada no Brasil"
+  },
+  "entrada": "loan_amnt / revenue",
+  "particoes": {
+    "treino": {
+      "anos": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "n": 95898,
+      "eventos": 15075
+    },
+    "selecao": {
+      "anos": [
+        2013
+      ],
+      "n": 134804,
+      "eventos": 21024
+    },
+    "calibracao": {
+      "anos": [
+        2014
+      ],
+      "n": 223102,
+      "eventos": 41161
+    },
+    "teste": {
+      "anos": [
+        2015
+      ],
+      "n": 375543,
+      "eventos": 75802
+    }
+  },
+  "anos_fora_do_protocolo": {
+    "2016": 293057,
+    "2017": 169117,
+    "2018": 56160
+  },
+  "selecao": [
+    {
+      "nome": "arvore_profundidade_2",
+      "treino": {
+        "n": 95898,
+        "eventos": 15075,
+        "taxa_evento": 0.15719827316523807,
+        "auc": 0.5821739411361179,
+        "average_precision": 0.19512507398208706,
+        "brier": 0.1306052352958177,
+        "log_loss": 0.42834125472028806,
+        "ks": 0.13148351754214094
+      },
+      "selecao": {
+        "n": 134804,
+        "eventos": 21024,
+        "taxa_evento": 0.15595976380522833,
+        "auc": 0.5901756152825568,
+        "average_precision": 0.19443443612999778,
+        "brier": 0.12972802995358895,
+        "log_loss": 0.42593612671324227,
+        "ks": 0.145201987974871
+      }
+    },
+    {
+      "nome": "arvore_profundidade_3",
+      "treino": {
+        "n": 95898,
+        "eventos": 15075,
+        "taxa_evento": 0.15719827316523807,
+        "auc": 0.586532079014912,
+        "average_precision": 0.20212709033773818,
+        "brier": 0.13051873630335706,
+        "log_loss": 0.42805617219422154,
+        "ks": 0.13308755087509877
+      },
+      "selecao": {
+        "n": 134804,
+        "eventos": 21024,
+        "taxa_evento": 0.15595976380522833,
+        "auc": 0.5943568592427025,
+        "average_precision": 0.19959186990644395,
+        "brier": 0.12969245201113394,
+        "log_loss": 0.4257802352807756,
+        "ks": 0.14951041563828615
+      }
+    },
+    {
+      "nome": "logistica_l2_0.01",
+      "treino": {
+        "n": 95898,
+        "eventos": 15075,
+        "taxa_evento": 0.15719827316523807,
+        "auc": 0.586972556311194,
+        "average_precision": 0.20984763504702278,
+        "brier": 0.13063786350582357,
+        "log_loss": 0.42844252911383085,
+        "ks": 0.13308755087509877
+      },
+      "selecao": {
+        "n": 134804,
+        "eventos": 21024,
+        "taxa_evento": 0.15595976380522833,
+        "auc": 0.5974290843025861,
+        "average_precision": 0.20705626340678704,
+        "brier": 0.12970314474331116,
+        "log_loss": 0.4258444786509025,
+        "ks": 0.15057969223096834
+      }
+    },
+    {
+      "nome": "logistica_l2_1.0",
+      "treino": {
+        "n": 95898,
+        "eventos": 15075,
+        "taxa_evento": 0.15719827316523807,
+        "auc": 0.586972556311194,
+        "average_precision": 0.20984763504702278,
+        "brier": 0.1320895599905174,
+        "log_loss": 0.43350893455932227,
+        "ks": 0.13308755087509877
+      },
+      "selecao": {
+        "n": 134804,
+        "eventos": 21024,
+        "taxa_evento": 0.15595976380522833,
+        "auc": 0.5974290843025861,
+        "average_precision": 0.20705626340678704,
+        "brier": 0.13124512702653604,
+        "log_loss": 0.4314447480160878,
+        "ks": 0.15057969223096834
+      }
+    }
+  ],
+  "modelo_selecionado": "arvore_profundidade_3",
+  "parametros": {
+    "profundidade": 3,
+    "minimo_folha": 1918,
+    "monotonic_cst": [
+      1
+    ],
+    "criterio": "log_loss",
+    "semente": 42
+  },
+  "calibracao": {
+    "metodo": "Sigmoide no logit da probabilidade bruta, inclinação não negativa",
+    "a": 1.1185684273163505,
+    "b": 0.35066052689516486,
+    "ano": 2014
+  },
+  "limites_ratio": {
+    "min": 0.01889313210848644,
+    "max": 0.5208333333333334,
+    "criterio": "Quantis 0,5% e 99,5% do treinamento"
+  },
+  "resultados": {
+    "treino": {
+      "n": 95898,
+      "eventos": 15075,
+      "taxa_evento": 0.15719827316523807,
+      "auc": 0.586532079014912,
+      "average_precision": 0.20212709033773818,
+      "brier": 0.1310844211842247,
+      "log_loss": 0.42979247609062576,
+      "ks": 0.13308755087509877
+    },
+    "selecao": {
+      "n": 134804,
+      "eventos": 21024,
+      "taxa_evento": 0.15595976380522833,
+      "auc": 0.5943568592427025,
+      "average_precision": 0.19959186990644395,
+      "brier": 0.1306472154033705,
+      "log_loss": 0.4287976909699065,
+      "ks": 0.14951041563828615
+    },
+    "calibracao": {
+      "n": 223102,
+      "eventos": 41161,
+      "taxa_evento": 0.18449408790598024,
+      "auc": 0.6004111048743965,
+      "average_precision": 0.2338717631176247,
+      "brier": 0.1477331462490829,
+      "log_loss": 0.4690993492772058,
+      "ks": 0.1566373007693831
+    },
+    "teste": {
+      "n": 375543,
+      "eventos": 75802,
+      "taxa_evento": 0.2018463930894731,
+      "auc": 0.599703420210224,
+      "average_precision": 0.2547387819557615,
+      "brier": 0.15832122463689527,
+      "log_loss": 0.49439371927572295,
+      "ks": 0.1527159292531039
+    }
+  },
+  "baseline_teste": {
+    "n": 375543,
+    "eventos": 75802,
+    "taxa_evento": 0.2018463930894731,
+    "auc": 0.5,
+    "average_precision": 0.2018463930894731,
+    "brier": 0.1614055291814241,
+    "log_loss": 0.5039289510689401,
+    "ks": 0.0
+  },
+  "auc_ic95_bootstrap": [
+    0.5973494676195286,
+    0.6021936114033699
+  ],
+  "bootstrap": {
+    "replicacoes": 100,
+    "unidade": "registro",
+    "semente": 42
+  },
+  "curva_calibracao_teste": [
+    {
+      "previsto": 0.12799302343725394,
+      "observado": 0.12977708450474307,
+      "n": 55133,
+      "eventos": 7155,
+      "ic95_wilson": [
+        0.12699770463822949,
+        0.13260805224051883
+      ]
+    },
+    {
+      "previsto": 0.1438709959255633,
+      "observado": 0.15692524402466884,
+      "n": 110747,
+      "eventos": 17379,
+      "ic95_wilson": [
+        0.15479494028208043,
+        0.15907934727126352
+      ]
+    },
+    {
+      "previsto": 0.1721529052321234,
+      "observado": 0.19768637532133676,
+      "n": 70020,
+      "eventos": 13842,
+      "ic95_wilson": [
+        0.19475316091231995,
+        0.2006527591571072
+      ]
+    },
+    {
+      "previsto": 0.1851193337750666,
+      "observado": 0.2184803950734813,
+      "n": 16807,
+      "eventos": 3672,
+      "ic95_wilson": [
+        0.21229799771606103,
+        0.22479145297085049
+      ]
+    },
+    {
+      "previsto": 0.21450525190946948,
+      "observado": 0.24336722829418853,
+      "n": 47303,
+      "eventos": 11512,
+      "ic95_wilson": [
+        0.23952114003130498,
+        0.24725499527389805
+      ]
+    },
+    {
+      "previsto": 0.245641873480093,
+      "observado": 0.2856494645774094,
+      "n": 33058,
+      "eventos": 9443,
+      "ic95_wilson": [
+        0.28080511355261667,
+        0.29054362642450887
+      ]
+    },
+    {
+      "previsto": 0.28698072869313196,
+      "observado": 0.30439614316064717,
+      "n": 30595,
+      "eventos": 9313,
+      "ic95_wilson": [
+        0.29926484010859894,
+        0.30957655945524926
+      ]
+    },
+    {
+      "previsto": 0.3350818095597716,
+      "observado": 0.29343434343434344,
+      "n": 11880,
+      "eventos": 3486,
+      "ic95_wilson": [
+        0.28531428453521496,
+        0.3016879472761937
+      ]
+    }
+  ],
+  "limiar_revisao": {
+    "valor": 0.28698072869313196,
+    "regra": "Estritamente acima do percentil 90 de calibração",
+    "fracao_acima_calibracao": 0.022205090048497998,
+    "fracao_acima_teste": 0.03163419368754044
+  }
+}

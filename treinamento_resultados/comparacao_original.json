@@ -1,0 +1,20 @@
+{
+  "estrutura_e_probabilidades_brutas": true,
+  "diferencas_calibracao": {
+    "a": 7.626258064497016e-05,
+    "b": 0.00012284555820130105
+  },
+  "diferenca_limiar": 7.548260806011786e-06,
+  "diferencas_dominio": {
+    "min": 0.0,
+    "max": 0.0
+  },
+  "diferencas_metricas_teste": {
+    "auc": 0.0,
+    "average_precision": 0.0,
+    "brier": 2.473248245093984e-09,
+    "log_loss": 3.685334920566774e-08,
+    "ks": 0.0
+  },
+  "aviso": "Compare valores completos; artefato histórico não foi substituído."
+}

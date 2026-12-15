@@ -1,0 +1,976 @@
+{
+  "produtos": [
+    {
+      "id": "pessoal",
+      "nome": "Crédito pessoal",
+      "descricao": "Não consignado, sem garantia modelada",
+      "sgs": 25464,
+      "prazo": 24,
+      "prazos": [
+        6,
+        12,
+        18,
+        24,
+        36,
+        48,
+        60
+      ],
+      "sistema": "PRICE",
+      "condicao": "Crédito pessoal não consignado; único produto com apoio do modelo P2P.",
+      "url": "https://dadosabertos.bcb.gov.br/dataset/25464-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---c"
+    },
+    {
+      "id": "veiculos",
+      "nome": "Veículos",
+      "descricao": "Aquisição de veículo",
+      "sgs": 25471,
+      "prazo": 48,
+      "prazos": [
+        12,
+        24,
+        36,
+        48,
+        60,
+        72
+      ],
+      "sistema": "PRICE",
+      "condicao": "Depende de avaliação do bem, entrada e política de garantia.",
+      "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a"
+    },
+    {
+      "id": "imobiliario",
+      "nome": "Imobiliário",
+      "descricao": "Taxas de mercado · SAC ilustrativo",
+      "sgs": 25497,
+      "prazo": 240,
+      "prazos": [
+        60,
+        120,
+        180,
+        240,
+        300,
+        360
+      ],
+      "sistema": "SAC",
+      "condicao": "SAC com taxa constante para demonstração. Não inclui TR, IPCA, seguros, cartório ou entrada.",
+      "url": "https://dadosabertos.bcb.gov.br/dataset/25497-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-direcionados---pessoas-fisic"
+    },
+    {
+      "id": "consignado",
+      "nome": "Consignado",
+      "descricao": "Média total de consignado PF",
+      "sgs": 25469,
+      "prazo": 60,
+      "prazos": [
+        12,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84
+      ],
+      "sistema": "PRICE",
+      "condicao": "Média agrega segmentos. Vínculo, convênio e margem legal não verificados.",
+      "url": "https://dadosabertos.bcb.gov.br/en/dataset/25469-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---c"
+    },
+    {
+      "id": "outros",
+      "nome": "Outros bens",
+      "descricao": "Financiamento de aquisição de bens",
+      "sgs": 25472,
+      "prazo": 24,
+      "prazos": [
+        6,
+        12,
+        18,
+        24,
+        36,
+        48,
+        60
+      ],
+      "sistema": "PRICE",
+      "condicao": "Custo de referência da modalidade de aquisição de outros bens.",
+      "url": "https://opendata.bcb.gov.br/en/dataset/25472-month-average-interest-rate-of-nonearmarked-new-credit-operations---households---other-goods-"
+    },
+    {
+      "id": "cartao",
+      "nome": "Cartão parcelado",
+      "descricao": "Parcelamento com juros",
+      "sgs": 25478,
+      "prazo": 12,
+      "prazos": [
+        3,
+        6,
+        9,
+        12,
+        18,
+        24,
+        36
+      ],
+      "sistema": "PRICE",
+      "condicao": "Aproximação por prestações fixas. Não representa compra sem juros nem rotativo de cartão.",
+      "url": "https://dadosabertos.bcb.gov.br/dataset/25478-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---c"
+    }
+  ],
+  "taxas": {
+    "25464": {
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.25464/dados/ultimos/12?formato=json",
+      "observacoes": [
+        {
+          "data": "01/08/2026",
+          "valor": "6.39"
+        },
+        {
+          "data": "01/07/2026",
+          "valor": "6.42"
+        },
+        {
+          "data": "01/06/2026",
+          "valor": "6.47"
+        },
+        {
+          "data": "01/05/2026",
+          "valor": "6.63"
+        },
+        {
+          "data": "01/04/2026",
+          "valor": "6.99"
+        },
+        {
+          "data": "01/03/2026",
+          "valor": "6.67"
+        },
+        {
+          "data": "01/02/2026",
+          "valor": "6.47"
+        },
+        {
+          "data": "01/01/2026",
+          "valor": "6.71"
+        },
+        {
+          "data": "01/12/2025",
+          "valor": "6.65"
+        },
+        {
+          "data": "01/11/2025",
+          "valor": "6.44"
+        },
+        {
+          "data": "01/10/2025",
+          "valor": "6.00"
+        },
+        {
+          "data": "01/09/2025",
+          "valor": "5.99"
+        }
+      ],
+      "ultima": {
+        "data": "01/08/2026",
+        "valor": "6.39"
+      },
+      "licenca": "ODbL",
+      "fonte": "Banco Central do Brasil / SGS",
+      "consultado_em": "2026-10-24T23:40:22.747510-03:00"
+    },
+    "25469": {
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.25469/dados/ultimos/12?formato=json",
+      "observacoes": [
+        {
+          "data": "01/08/2026",
+          "valor": "2.14"
+        },
+        {
+          "data": "01/07/2026",
+          "valor": "2.11"
+        },
+        {
+          "data": "01/06/2026",
+          "valor": "2.10"
+        },
+        {
+          "data": "01/05/2026",
+          "valor": "2.07"
+        },
+        {
+          "data": "01/04/2026",
+          "valor": "2.09"
+        },
+        {
+          "data": "01/03/2026",
+          "valor": "2.08"
+        },
+        {
+          "data": "01/02/2026",
+          "valor": "2.09"
+        },
+        {
+          "data": "01/01/2026",
+          "valor": "2.05"
+        },
+        {
+          "data": "01/12/2025",
+          "valor": "2.02"
+        },
+        {
+          "data": "01/11/2025",
+          "valor": "2.01"
+        },
+        {
+          "data": "01/10/2025",
+          "valor": "2.02"
+        },
+        {
+          "data": "01/09/2025",
+          "valor": "2.00"
+        }
+      ],
+      "ultima": {
+        "data": "01/08/2026",
+        "valor": "2.14"
+      },
+      "licenca": "ODbL",
+      "fonte": "Banco Central do Brasil / SGS",
+      "consultado_em": "2026-10-24T23:40:22.747510-03:00"
+    },
+    "25471": {
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.25471/dados/ultimos/12?formato=json",
+      "observacoes": [
+        {
+          "data": "01/08/2026",
+          "valor": "1.97"
+        },
+        {
+          "data": "01/07/2026",
+          "valor": "1.98"
+        },
+        {
+          "data": "01/06/2026",
+          "valor": "1.97"
+        },
+        {
+          "data": "01/05/2026",
+          "valor": "1.97"
+        },
+        {
+          "data": "01/04/2026",
+          "valor": "1.99"
+        },
+        {
+          "data": "01/03/2026",
+          "valor": "1.98"
+        },
+        {
+          "data": "01/02/2026",
+          "valor": "2.03"
+        },
+        {
+          "data": "01/01/2026",
+          "valor": "2.06"
+        },
+        {
+          "data": "01/12/2025",
+          "valor": "1.97"
+        },
+        {
+          "data": "01/11/2025",
+          "valor": "2.01"
+        },
+        {
+          "data": "01/10/2025",
+          "valor": "2.04"
+        },
+        {
+          "data": "01/09/2025",
+          "valor": "2.03"
+        }
+      ],
+      "ultima": {
+        "data": "01/08/2026",
+        "valor": "1.97"
+      },
+      "licenca": "ODbL",
+      "fonte": "Banco Central do Brasil / SGS",
+      "consultado_em": "2026-10-24T23:40:22.747510-03:00"
+    },
+    "25472": {
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.25472/dados/ultimos/12?formato=json",
+      "observacoes": [
+        {
+          "data": "01/08/2026",
+          "valor": "6.14"
+        },
+        {
+          "data": "01/07/2026",
+          "valor": "5.96"
+        },
+        {
+          "data": "01/06/2026",
+          "valor": "6.04"
+        },
+        {
+          "data": "01/05/2026",
+          "valor": "6.08"
+        },
+        {
+          "data": "01/04/2026",
+          "valor": "5.90"
+        },
+        {
+          "data": "01/03/2026",
+          "valor": "5.56"
+        },
+        {
+          "data": "01/02/2026",
+          "valor": "5.43"
+        },
+        {
+          "data": "01/01/2026",
+          "valor": "5.39"
+        },
+        {
+          "data": "01/12/2025",
+          "valor": "5.44"
+        },
+        {
+          "data": "01/11/2025",
+          "valor": "5.53"
+        },
+        {
+          "data": "01/10/2025",
+          "valor": "5.37"
+        },
+        {
+          "data": "01/09/2025",
+          "valor": "5.36"
+        }
+      ],
+      "ultima": {
+        "data": "01/08/2026",
+        "valor": "6.14"
+      },
+      "licenca": "ODbL",
+      "fonte": "Banco Central do Brasil / SGS",
+      "consultado_em": "2026-10-24T23:40:22.747510-03:00"
+    },
+    "25478": {
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.25478/dados/ultimos/12?formato=json",
+      "observacoes": [
+        {
+          "data": "01/08/2026",
+          "valor": "9.34"
+        },
+        {
+          "data": "01/07/2026",
+          "valor": "9.26"
+        },
+        {
+          "data": "01/06/2026",
+          "valor": "9.32"
+        },
+        {
+          "data": "01/05/2026",
+          "valor": "9.26"
+        },
+        {
+          "data": "01/04/2026",
+          "valor": "9.22"
+        },
+        {
+          "data": "01/03/2026",
+          "valor": "9.34"
+        },
+        {
+          "data": "01/02/2026",
+          "valor": "9.48"
+        },
+        {
+          "data": "01/01/2026",
+          "valor": "9.43"
+        },
+        {
+          "data": "01/12/2025",
+          "valor": "9.35"
+        },
+        {
+          "data": "01/11/2025",
+          "valor": "9.30"
+        },
+        {
+          "data": "01/10/2025",
+          "valor": "9.20"
+        },
+        {
+          "data": "01/09/2025",
+          "valor": "9.05"
+        }
+      ],
+      "ultima": {
+        "data": "01/08/2026",
+        "valor": "9.34"
+      },
+      "licenca": "ODbL",
+      "fonte": "Banco Central do Brasil / SGS",
+      "consultado_em": "2026-10-24T23:40:22.747510-03:00"
+    },
+    "25497": {
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.25497/dados/ultimos/12?formato=json",
+      "observacoes": [
+        {
+          "data": "01/08/2026",
+          "valor": "1.12"
+        },
+        {
+          "data": "01/07/2026",
+          "valor": "1.12"
+        },
+        {
+          "data": "01/06/2026",
+          "valor": "1.12"
+        },
+        {
+          "data": "01/05/2026",
+          "valor": "1.12"
+        },
+        {
+          "data": "01/04/2026",
+          "valor": "1.12"
+        },
+        {
+          "data": "01/03/2026",
+          "valor": "1.12"
+        },
+        {
+          "data": "01/02/2026",
+          "valor": "1.10"
+        },
+        {
+          "data": "01/01/2026",
+          "valor": "1.14"
+        },
+        {
+          "data": "01/12/2025",
+          "valor": "1.15"
+        },
+        {
+          "data": "01/11/2025",
+          "valor": "1.15"
+        },
+        {
+          "data": "01/10/2025",
+          "valor": "1.16"
+        },
+        {
+          "data": "01/09/2025",
+          "valor": "1.16"
+        }
+      ],
+      "ultima": {
+        "data": "01/08/2026",
+        "valor": "1.12"
+      },
+      "licenca": "ODbL",
+      "fonte": "Banco Central do Brasil / SGS",
+      "consultado_em": "2026-10-24T23:40:22.747510-03:00"
+    }
+  },
+  "modelo": {
+    "tipo": "arvore_monotonica_calibrada",
+    "nodes": [
+      {
+        "id": 0,
+        "limite_ratio": 0.26340949535369873,
+        "esquerda": 1,
+        "direita": 8,
+        "p_bruta": 0.15719827316523804,
+        "n": 95898
+      },
+      {
+        "id": 1,
+        "limite_ratio": 0.18649324029684067,
+        "esquerda": 2,
+        "direita": 5,
+        "p_bruta": 0.13293143521208595,
+        "n": 68840
+      },
+      {
+        "id": 2,
+        "limite_ratio": 0.09747344255447388,
+        "esquerda": 3,
+        "direita": 4,
+        "p_bruta": 0.12408097699610765,
+        "n": 48557
+      },
+      {
+        "id": 3,
+        "limite_ratio": null,
+        "esquerda": -1,
+        "direita": -1,
+        "p_bruta": 0.116200125339461,
+        "n": 19148
+      },
+      {
+        "id": 4,
+        "limite_ratio": null,
+        "esquerda": -1,
+        "direita": -1,
+        "p_bruta": 0.12921214594171848,
+        "n": 29409
+      },
+      {
+        "id": 5,
+        "limite_ratio": 0.24747449159622192,
+        "esquerda": 6,
+        "direita": 7,
+        "p_bruta": 0.15411921313415178,
+        "n": 20283
+      },
+      {
+        "id": 6,
+        "limite_ratio": null,
+        "esquerda": -1,
+        "direita": -1,
+        "p_bruta": 0.15219753682685344,
+        "n": 16564
+      },
+      {
+        "id": 7,
+        "limite_ratio": null,
+        "esquerda": -1,
+        "direita": -1,
+        "p_bruta": 0.16267813928475394,
+        "n": 3719
+      },
+      {
+        "id": 8,
+        "limite_ratio": 0.3676944971084595,
+        "esquerda": 9,
+        "direita": 12,
+        "p_bruta": 0.21893709808559392,
+        "n": 27058
+      },
+      {
+        "id": 9,
+        "limite_ratio": 0.31930865347385406,
+        "esquerda": 10,
+        "direita": 11,
+        "p_bruta": 0.196506296790668,
+        "n": 17231
+      },
+      {
+        "id": 10,
+        "limite_ratio": null,
+        "esquerda": -1,
+        "direita": -1,
+        "p_bruta": 0.1863529871144084,
+        "n": 10244
+      },
+      {
+        "id": 11,
+        "limite_ratio": null,
+        "esquerda": -1,
+        "direita": -1,
+        "p_bruta": 0.21139258623157298,
+        "n": 6987
+      },
+      {
+        "id": 12,
+        "limite_ratio": 0.44229353964328766,
+        "esquerda": 13,
+        "direita": 14,
+        "p_bruta": 0.2582680370408059,
+        "n": 9827
+      },
+      {
+        "id": 13,
+        "limite_ratio": null,
+        "esquerda": -1,
+        "direita": -1,
+        "p_bruta": 0.24469413233458182,
+        "n": 6408
+      },
+      {
+        "id": 14,
+        "limite_ratio": null,
+        "esquerda": -1,
+        "direita": -1,
+        "p_bruta": 0.28370868675051186,
+        "n": 3419
+      }
+    ],
+    "calibracao": {
+      "metodo": "Sigmoide no logit da probabilidade bruta, inclinação não negativa",
+      "a": 1.1184921647357056,
+      "b": 0.35053768133696356,
+      "ano": 2014
+    },
+    "limites_ratio": {
+      "min": 0.01889313210848644,
+      "max": 0.5208333333333334,
+      "criterio": "Quantis 0,5% e 99,5% do treinamento"
+    },
+    "limiar_revisao": 0.28697318043232595,
+    "alvo": {
+      "nome": "default",
+      "evento": "Charged Off na curadoria; 0 = Fully Paid e 1 = default",
+      "nao_e": "Aprovação bancária, prazo fixo de 90 dias ou probabilidade validada no Brasil"
+    },
+    "fonte_sha256": "207d65b2712f775a91404496ab27c786ac0da6b0f977f849e6d5d8149e925acc",
+    "regra_participacao": "Somente apoio didático no crédito pessoal não consignado; demais modalidades sem inferência."
+  },
+  "relatorio": {
+    "criado_em": "2026-10-24T23:41:24.097388-03:00",
+    "ambiente": {
+      "python": "3.12.14",
+      "sklearn": "1.8.0",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3"
+    },
+    "fonte": {
+      "nome": "Lending Club loan dataset for granting models",
+      "doi": "10.5281/zenodo.11295916",
+      "url": "https://zenodo.org/records/11295916",
+      "licenca": "CC BY 4.0",
+      "autores": "Ariza-Garzón, M. J.; Sanz-Guerrero, M.; Arroyo Gallardo, J.; Lending Club",
+      "sha256": "207d65b2712f775a91404496ab27c786ac0da6b0f977f849e6d5d8149e925acc",
+      "linhas_originais": 1347681,
+      "linhas_invalidas_excluidas": 0,
+      "ids_duplicados": 0
+    },
+    "alvo": {
+      "nome": "default",
+      "evento": "Charged Off na curadoria; 0 = Fully Paid e 1 = default",
+      "nao_e": "Aprovação bancária, prazo fixo de 90 dias ou probabilidade validada no Brasil"
+    },
+    "entrada": {
+      "preditor": "valor_solicitado / (12 * salario_mensal)",
+      "justificativa": "Razão entre valores na mesma moeda; elimina a unidade, sem eliminar mudança de população e país.",
+      "features_nao_usadas": [
+        "FICO",
+        "juros da operação",
+        "grade",
+        "subgrade",
+        "estado",
+        "CEP",
+        "textos",
+        "histórico posterior"
+      ]
+    },
+    "particoes": {
+      "treino": {
+        "anos": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012
+        ],
+        "n": 95898,
+        "eventos": 15075
+      },
+      "selecao": {
+        "anos": [
+          2013
+        ],
+        "n": 134804,
+        "eventos": 21024
+      },
+      "calibracao": {
+        "anos": [
+          2014
+        ],
+        "n": 223102,
+        "eventos": 41161
+      },
+      "teste": {
+        "anos": [
+          2015
+        ],
+        "n": 375543,
+        "eventos": 75802
+      }
+    },
+    "anos_fora_do_protocolo": {
+      "2016": 293057,
+      "2017": 169117,
+      "2018": 56160
+    },
+    "selecao": [
+      {
+        "nome": "arvore_profundidade_2",
+        "treino": {
+          "n": 95898,
+          "eventos": 15075,
+          "taxa_evento": 0.15719827316523807,
+          "auc": 0.5821739411361179,
+          "average_precision": 0.19512507398208706,
+          "brier": 0.1306052352958177,
+          "log_loss": 0.42834125472028806,
+          "ks": 0.13148351754214094
+        },
+        "selecao": {
+          "n": 134804,
+          "eventos": 21024,
+          "taxa_evento": 0.15595976380522833,
+          "auc": 0.5901756152825568,
+          "average_precision": 0.19443443612999778,
+          "brier": 0.12972802995358895,
+          "log_loss": 0.42593612671324227,
+          "ks": 0.145201987974871
+        }
+      },
+      {
+        "nome": "arvore_profundidade_3",
+        "treino": {
+          "n": 95898,
+          "eventos": 15075,
+          "taxa_evento": 0.15719827316523807,
+          "auc": 0.586532079014912,
+          "average_precision": 0.20212709033773818,
+          "brier": 0.13051873630335706,
+          "log_loss": 0.42805617219422154,
+          "ks": 0.13308755087509877
+        },
+        "selecao": {
+          "n": 134804,
+          "eventos": 21024,
+          "taxa_evento": 0.15595976380522833,
+          "auc": 0.5943568592427025,
+          "average_precision": 0.19959186990644395,
+          "brier": 0.12969245201113394,
+          "log_loss": 0.4257802352807756,
+          "ks": 0.14951041563828615
+        }
+      },
+      {
+        "nome": "logistica_l2_0.01",
+        "treino": {
+          "n": 95898,
+          "eventos": 15075,
+          "taxa_evento": 0.15719827316523807,
+          "auc": 0.586972556311194,
+          "average_precision": 0.20984763504702278,
+          "brier": 0.13063786350610218,
+          "log_loss": 0.4284425291139776,
+          "ks": 0.13308755087509877
+        },
+        "selecao": {
+          "n": 134804,
+          "eventos": 21024,
+          "taxa_evento": 0.15595976380522833,
+          "auc": 0.5974290843025861,
+          "average_precision": 0.20705626340678704,
+          "brier": 0.12970314474113007,
+          "log_loss": 0.4258444786408955,
+          "ks": 0.15057969223096834
+        }
+      },
+      {
+        "nome": "logistica_l2_1.0",
+        "treino": {
+          "n": 95898,
+          "eventos": 15075,
+          "taxa_evento": 0.15719827316523807,
+          "auc": 0.586972556311194,
+          "average_precision": 0.20984763504702275,
+          "brier": 0.1320895599673987,
+          "log_loss": 0.4335089344848606,
+          "ks": 0.13308755087509877
+        },
+        "selecao": {
+          "n": 134804,
+          "eventos": 21024,
+          "taxa_evento": 0.15595976380522833,
+          "auc": 0.5974290843025861,
+          "average_precision": 0.20705626340678704,
+          "brier": 0.13124512701027033,
+          "log_loss": 0.4314447479671873,
+          "ks": 0.15057969223096834
+        }
+      }
+    ],
+    "modelo_selecionado": "arvore_profundidade_3",
+    "criterio": "Menor log loss em 2013 entre as duas árvores; logística reportada como comparação.",
+    "parametros": {
+      "profundidade": 3,
+      "minimo_folha": 1918,
+      "monotonic_cst": [
+        1
+      ],
+      "criterio": "log_loss"
+    },
+    "calibracao": {
+      "metodo": "Sigmoide no logit da probabilidade bruta, inclinação não negativa",
+      "a": 1.1184921647357056,
+      "b": 0.35053768133696356,
+      "ano": 2014
+    },
+    "resultados": {
+      "treino": {
+        "n": 95898,
+        "eventos": 15075,
+        "taxa_evento": 0.15719827316523807,
+        "auc": 0.586532079014912,
+        "average_precision": 0.20212709033773818,
+        "brier": 0.13108435498508328,
+        "log_loss": 0.42979239566497174,
+        "ks": 0.13308755087509877
+      },
+      "selecao": {
+        "n": 134804,
+        "eventos": 21024,
+        "taxa_evento": 0.15595976380522833,
+        "auc": 0.5943568592427025,
+        "average_precision": 0.19959186990644395,
+        "brier": 0.13064713229766795,
+        "log_loss": 0.42879760749701734,
+        "ks": 0.14951041563828615
+      },
+      "calibracao": {
+        "n": 223102,
+        "eventos": 41161,
+        "taxa_evento": 0.18449408790598024,
+        "auc": 0.6004111048743965,
+        "average_precision": 0.2338717631176247,
+        "brier": 0.1477331290052899,
+        "log_loss": 0.46909934931985975,
+        "ks": 0.1566373007693831
+      },
+      "teste": {
+        "n": 375543,
+        "eventos": 75802,
+        "taxa_evento": 0.2018463930894731,
+        "auc": 0.599703420210224,
+        "average_precision": 0.2547387819557615,
+        "brier": 0.15832122216364702,
+        "log_loss": 0.49439368242237375,
+        "ks": 0.1527159292531039
+      }
+    },
+    "baseline_teste": {
+      "n": 375543,
+      "eventos": 75802,
+      "taxa_evento": 0.2018463930894731,
+      "auc": 0.5,
+      "average_precision": 0.2018463930894731,
+      "brier": 0.1614055291814241,
+      "log_loss": 0.5039289510689401,
+      "ks": 0
+    },
+    "auc_ic95_bootstrap": [
+      0.5973494676195286,
+      0.6021936114033699
+    ],
+    "bootstrap": {
+      "replicacoes": 100,
+      "unidade": "registro",
+      "semente": 42
+    },
+    "curva_calibracao_teste": [
+      {
+        "previsto": 0.1279965821753202,
+        "observado": 0.12977708450474307,
+        "n": 55133,
+        "eventos": 7155,
+        "ic95_wilson": [
+          0.126997654038688,
+          0.13260810473585882
+        ]
+      },
+      {
+        "previsto": 0.14387378691557676,
+        "observado": 0.15692524402466884,
+        "n": 110747,
+        "eventos": 17379,
+        "ic95_wilson": [
+          0.15479490135533427,
+          0.15907938707264638
+        ]
+      },
+      {
+        "previsto": 0.17215406432218722,
+        "observado": 0.19768637532133676,
+        "n": 70020,
+        "eventos": 13842,
+        "ic95_wilson": [
+          0.1947531073188125,
+          0.20065281396957335
+        ]
+      },
+      {
+        "previsto": 0.1851196514227439,
+        "observado": 0.2184803950734813,
+        "n": 16807,
+        "eventos": 3672,
+        "ic95_wilson": [
+          0.2122978853066179,
+          0.22479157010767856
+        ]
+      },
+      {
+        "previsto": 0.2145034922837828,
+        "observado": 0.24336722829418853,
+        "n": 47303,
+        "eventos": 11512,
+        "ic95_wilson": [
+          0.2395210697438186,
+          0.24725506709301476
+        ]
+      },
+      {
+        "previsto": 0.2456377149698202,
+        "observado": 0.2856494645774094,
+        "n": 33058,
+        "eventos": 9443,
+        "ic95_wilson": [
+          0.2808050250005032,
+          0.2905437168070313
+        ]
+      },
+      {
+        "previsto": 0.28697318043232595,
+        "observado": 0.30439614316064717,
+        "n": 30595,
+        "eventos": 9313,
+        "ic95_wilson": [
+          0.29926474627885097,
+          0.309576655089755
+        ]
+      },
+      {
+        "previsto": 0.3350701758737471,
+        "observado": 0.29343434343434344,
+        "n": 11880,
+        "eventos": 3486,
+        "ic95_wilson": [
+          0.28531413658932303,
+          0.3016881001284736
+        ]
+      }
+    ],
+    "limiar_revisao": {
+      "valor": 0.28697318043232595,
+      "regra": "Estimativa estritamente acima do percentil 90 de calibração",
+      "natureza": "Hipótese didática de revisão; não é política de instituição financeira",
+      "fracao_acima_calibracao": 0.022205090048497998,
+      "fracao_acima_teste": 0.03163419368754044
+    },
+    "limites_ratio": {
+      "min": 0.01889313210848644,
+      "max": 0.5208333333333334,
+      "criterio": "Quantis 0,5% e 99,5% do treinamento"
+    },
+    "limitacoes": [
+      "Empréstimos concedidos nos EUA; não inclui decisões de recusa nem operações brasileiras.",
+      "Curadoria conserva apenas contratos com desfecho resolvido: viés de seleção e possibilidade de censura.",
+      "Só renda e valor: despesas, renda disponível, estabilidade e histórico não são inferidos.",
+      "Identificadores são de empréstimo; não foi possível verificar repetição do mesmo tomador entre anos.",
+      "Separação temporal por concessão não informa a data em que cada desfecho ficou disponível; simulação retrospectiva, não backtest operacional sem vazamento.",
+      "Modelo não validado para financiamento com garantia, consignado, cartão ou população brasileira.",
+      "Restrições e regularização reduzem riscos; nenhum procedimento garante ausência de sobreajuste.",
+      "Intervalos por registro não corrigem eventual dependência entre empréstimos do mesmo tomador."
+    ]
+  }
+}
