@@ -2,9 +2,15 @@
 
 **Gabriel Neri e Thiago Tanaka** — Engenharia da Computação, Faculdade ESEG – Grupo Etapa (2026). Orientador: Marino Catarino.
 
-Este repositório reúne a implementação em Python do motor experimental de decisão de crédito apresentado no Trabalho de Graduação (TG) *Motor experimental de decisão de crédito com regras explicáveis e árvore de decisão*. O projeto integra cálculos financeiros, regras explicáveis e uma árvore de decisão calibrada para realizar simulações acadêmicas de crédito. Inclui a execução pelo terminal, os parâmetros do modelo, testes automatizados e um script de reprodução do treinamento conforme a metodologia do artigo.
+Este repositório reúne a implementação em Python do motor experimental de decisão de crédito apresentado no Trabalho de Graduação (TG) *Motor experimental de decisão de crédito com regras explicáveis e árvore de decisão*. O projeto integra cálculos financeiros, regras explicáveis e uma árvore de decisão calibrada para realizar simulações acadêmicas de crédito. Inclui a execução pelo terminal em Python, uma interface de demonstração independente em HTML e JavaScript, os parâmetros do modelo, testes automatizados e um script de reprodução do treinamento conforme a metodologia do artigo.
 
 ## Executar
+
+### Simulador no navegador
+
+Abra o arquivo [`simulador.html`](simulador.html) diretamente no navegador. Não é necessário instalar Python, dependências ou iniciar um servidor. A página permite escolher as seis modalidades de crédito, reproduzir os quatro cenários fictícios do artigo, personalizar as entradas e comparar o parecer com e sem a participação da árvore de decisão. O modelo e as taxas de referência estão incorporados ao arquivo, permitindo o funcionamento offline.
+
+### Simulador em Python
 
 Python 3.12 recomendado (versão usada no artigo). O simulador utiliza apenas a biblioteca padrão, sem instalação de dependências externas. As bibliotecas do `requirements.txt` são necessárias somente para o treinamento.
 
@@ -47,6 +53,7 @@ print(resultado["calc"]["maior"])
 |---|---|
 | `motor_credito.py` | Validação, cálculo financeiro, regras, inferência e alternativas de prazo. |
 | `simular.py` | Interface de terminal, cenários e exportação JSON. |
+| `simulador.html` | Interface visual independente, com cálculo financeiro, regras e inferência no navegador. |
 | `dados_projeto.json` | Produtos, taxas de referência, árvore de decisão e relatório do experimento. |
 | `test_motor.py` | Testes automatizados da implementação Python. |
 | `referencia_js.json` | Resultados de referência da demonstração em JavaScript, utilizados nos testes de equivalência. |
@@ -151,7 +158,7 @@ Os testes da implementação em Python conferem 85 entradas do simulador (inclui
 
 ## Escopo e limitações
 
-O repositório disponibiliza o motor de simulação em Python com interface de terminal. O artigo descreve também a demonstração executada no navegador, com os artefatos do modelo exportados em JSON. O CSV bruto da Lending Club não é distribuído no repositório; o script obtém a fonte pública automaticamente. O script `treinar_modelo.py` permite reproduzir a metodologia documentada no artigo. As métricas foram reproduzidas na precisão publicada. O arquivo `treinamento_resultados/comparacao_original.json` registra a equivalência da estrutura e das probabilidades brutas, além da igualdade dos limites do domínio. A AUC, a average precision e o KS coincidem nos valores completos registrados; Brier, log loss, calibração e limiar apresentam pequenas diferenças numéricas. O modelo original permanece preservado em `dados_projeto.json`. A atualização online opcional das taxas mencionada no artigo não está implementada nesta interface; são utilizadas as taxas de referência do experimento, com personalização por cenário. Os testes de equivalência não constituem validação bancária.
+O repositório disponibiliza o motor de simulação em Python com interface de terminal e uma página HTML independente para demonstração no navegador, com os artefatos do modelo incorporados em JSON. A página contém somente o simulador, sem os slides da apresentação. O CSV bruto da Lending Club não é distribuído no repositório; o script obtém a fonte pública automaticamente. O script `treinar_modelo.py` permite reproduzir a metodologia documentada no artigo. As métricas foram reproduzidas na precisão publicada. O arquivo `treinamento_resultados/comparacao_original.json` registra a equivalência da estrutura e das probabilidades brutas, além da igualdade dos limites do domínio. A AUC, a average precision e o KS coincidem nos valores completos registrados; Brier, log loss, calibração e limiar apresentam pequenas diferenças numéricas. O modelo original permanece preservado em `dados_projeto.json`. A atualização online opcional das taxas mencionada no artigo não está implementada nas interfaces disponibilizadas; são utilizadas as taxas de referência do experimento, com personalização por cenário. A exportação do resultado em JSON está disponível pela interface de terminal. Os testes de equivalência não constituem validação bancária.
 
 Pré-análise estritamente acadêmica, sem consulta a birôs, contratação ou probabilidade validada para a população brasileira. Os limites são didáticos, e a estimativa de default não representa chance de aprovação. Não utilize para decisões reais de crédito.
 
